@@ -195,7 +195,7 @@ define([
             // present when the document loads.
             //
             var iframe = domConstruct.create('iframe', {
-              sandbox: 'allow-scripts',
+              sandbox: 'allow-scripts allow-downloads',
               style: 'width:100%;height:100%'
             });
             domConstruct.place(iframe, this.viewer.containerNode);
